@@ -4,5 +4,6 @@
       "source": "/(.*)",
       "destination": "/index.html"
     }
-  ]
+  ],
+  "ignoreCommand": "git log -1 --format=%s | grep -Fq '[skip vercel]'"
 }
